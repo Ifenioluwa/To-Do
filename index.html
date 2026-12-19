@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f1e9">
+    <title>Daywell — A little more in your day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Daywell home">
+                <span class="brand-mark" aria-hidden="true">d</span>
+                <span>daywell</span>
+            </a>
+            <span class="topbar-note"><span class="status-dot"></span> A little space to focus</span>
+        </header>
+
+        <main class="dashboard">
+            <section class="welcome" aria-labelledby="page-title">
+                <p class="eyebrow">YOUR DAY, AT YOUR PACE</p>
+                <h1 id="page-title">Make room for<br><em>what matters.</em></h1>
+                <p class="welcome-copy">A softer place to collect your thoughts and take things one step at a time.</p>
+            </section>
+
+            <div class="content-grid">
+                <section class="todo-container" aria-labelledby="tasks-title">
+                    <div class="card-heading">
+                        <div>
+                            <p class="section-kicker">THE LITTLE THINGS</p>
+                            <h2 id="tasks-title">Your to-do list</h2>
+                        </div>
+                        <span class="heading-sparkle" aria-hidden="true">✳</span>
+                    </div>
+
+                    <div class="input-section">
+                        <label class="sr-only" for="input-btn">Add a task</label>
+                        <input type="text" id="input-btn" placeholder="What’s on your mind?" autocomplete="off">
+                        <button type="button" onclick="addTask()">
+                            <span aria-hidden="true">＋</span> Add task
+                        </button>
+                    </div>
+
+                    <div class="list-section">
+                        <ul id="list-item" aria-label="Your tasks"></ul>
+                    </div>
+                    <p class="card-footnote"><span aria-hidden="true">✦</span> One thing at a time is plenty.</p>
+                </section>
+
+                <aside class="side-note" aria-label="A gentle reminder">
+                    <div class="sun-doodle" aria-hidden="true">
+                        <span class="sun-core"></span>
+                    </div>
+                    <p class="section-kicker">A GENTLE REMINDER</p>
+                    <p class="reminder-quote">“You don’t have to do it all. Just the next thing.”</p>
+                    <div class="note-divider"></div>
+                    <p class="reminder-caption">Give yourself credit for showing up.</p>
+                    <span class="note-flower" aria-hidden="true">✿</span>
+                </aside>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <span>Made for slower, more thoughtful days.</span>
+            <span class="footer-heart" aria-hidden="true">♥</span>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
